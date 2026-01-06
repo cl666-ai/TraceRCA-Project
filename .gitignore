@@ -1,1 +1,8 @@
 .DS_Store
+# === 补充忽略规则 ===
+__pycache__/
+*.py[cod]
+.vscode/
+dataset/
+experiment_logs/
+final_report*.csv
